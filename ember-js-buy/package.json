@@ -1,7 +1,7 @@
 {
   "name": "ember-js-buy",
   "version": "0.0.0",
-  "description": "An Ember example using the js-buy-sdk",
+  "description": "An example usage of the js-buy-sdk built with Ember",
   "license": "MIT",
   "author": "",
   "directories": {
